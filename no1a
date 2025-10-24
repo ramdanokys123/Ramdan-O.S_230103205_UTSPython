@@ -1,0 +1,14 @@
+no 1
+# Membuat environment Python bernama 'env'
+python -m venv ramdan
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+# Mengaktifkan environment di PowerShell (gunakan .\ di depan)
+.\ramdan\Scripts\Activate
+
+# Instal paket requests versi 2.x.x
+python -m pip install requests==2.*
+
+# Menjalankan file Python utama (misal kasir.py)
+python kasir.py
